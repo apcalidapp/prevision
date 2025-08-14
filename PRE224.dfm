@@ -1,0 +1,260 @@
+object Fmanfechapago: TFmanfechapago
+  Left = 306
+  Top = 231
+  BorderStyle = bsDialog
+  Caption = 'Mantenimiento fecha de pago - Hoja de cargo'
+  ClientHeight = 276
+  ClientWidth = 755
+  Color = 13165023
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  OldCreateOrder = False
+  Position = poMainFormCenter
+  OnActivate = FormActivate
+  PixelsPerInch = 96
+  TextHeight = 13
+  object btncerrar: TBitBtn
+    Left = 655
+    Top = 240
+    Width = 91
+    Height = 28
+    Caption = 'Cerrar'
+    TabOrder = 0
+    OnClick = btncerrarClick
+    Glyph.Data = {
+      76010000424D7601000000000000760000002800000020000000100000000100
+      04000000000000010000120B0000120B00001000000000000000000000000000
+      800000800000008080008000000080008000808000007F7F7F00BFBFBF000000
+      FF0000FF000000FFFF00FF000000FF00FF00FFFF0000FFFFFF00330000000000
+      03333377777777777F333301111111110333337F333333337F33330111111111
+      0333337F333333337F333301111111110333337F333333337F33330111111111
+      0333337F333333337F333301111111110333337F333333337F33330111111111
+      0333337F3333333F7F333301111111B10333337F333333737F33330111111111
+      0333337F333333337F333301111111110333337F33FFFFF37F3333011EEEEE11
+      0333337F377777F37F3333011EEEEE110333337F37FFF7F37F3333011EEEEE11
+      0333337F377777337F333301111111110333337F333333337F33330111111111
+      0333337FFFFFFFFF7F3333000000000003333377777777777333}
+    NumGlyphs = 2
+  end
+  object dbgfechapago: TwwDBGrid
+    Left = 8
+    Top = 9
+    Width = 737
+    Height = 225
+    DisableThemesInTitle = False
+    IniAttributes.Delimiter = ';;'
+    TitleColor = clBtnFace
+    FixedCols = 0
+    ShowHorzScrollBar = True
+    DataSource = DM1.dsQry2
+    Options = [dgAlwaysShowEditor, dgTitles, dgIndicator, dgColumnResize, dgColLines, dgRowLines, dgTabs, dgRowSelect, dgAlwaysShowSelection, dgConfirmDelete, dgCancelOnExit, dgWordWrap]
+    TabOrder = 1
+    TitleAlignment = taLeftJustify
+    TitleFont.Charset = DEFAULT_CHARSET
+    TitleFont.Color = clWindowText
+    TitleFont.Height = -11
+    TitleFont.Name = 'MS Sans Serif'
+    TitleFont.Style = []
+    TitleLines = 2
+    TitleButtons = False
+    OnDblClick = dbgfechapagoDblClick
+    object dbgfechapagoIButton: TwwIButton
+      Left = 0
+      Top = 0
+      Width = 30
+      Height = 30
+      AllowAllUp = True
+      Glyph.Data = {
+        76010000424D7601000000000000760000002800000020000000100000000100
+        04000000000000010000130B0000130B00001000000000000000000000000000
+        800000800000008080008000000080008000808000007F7F7F00BFBFBF000000
+        FF0000FF000000FFFF00FF000000FF00FF00FFFF0000FFFFFF00333333333333
+        33333333FF33333333FF333993333333300033377F3333333777333993333333
+        300033F77FFF3333377739999993333333333777777F3333333F399999933333
+        33003777777333333377333993333333330033377F3333333377333993333333
+        3333333773333333333F333333333333330033333333F33333773333333C3333
+        330033333337FF3333773333333CC333333333FFFFF77FFF3FF33CCCCCCCCCC3
+        993337777777777F77F33CCCCCCCCCC3993337777777777377333333333CC333
+        333333333337733333FF3333333C333330003333333733333777333333333333
+        3000333333333333377733333333333333333333333333333333}
+      NumGlyphs = 2
+      OnClick = dbgfechapagoIButtonClick
+    end
+  end
+  object btnborrar: TBitBtn
+    Left = 561
+    Top = 239
+    Width = 91
+    Height = 28
+    Caption = 'Borrar registro'
+    TabOrder = 2
+    OnClick = btnborrarClick
+    Glyph.Data = {
+      76010000424D7601000000000000760000002800000020000000100000000100
+      04000000000000010000130B0000130B00001000000000000000000000000000
+      800000800000008080008000000080008000808000007F7F7F00BFBFBF000000
+      FF0000FF000000FFFF00FF000000FF00FF00FFFF0000FFFFFF00333333333333
+      333333333333333333FF33333333333330003333333333333777333333333333
+      300033FFFFFF3333377739999993333333333777777F3333333F399999933333
+      3300377777733333337733333333333333003333333333333377333333333333
+      3333333333333333333F333333333333330033333F33333333773333C3333333
+      330033337F3333333377333CC3333333333333F77FFFFFFF3FF33CCCCCCCCCC3
+      993337777777777F77F33CCCCCCCCCC399333777777777737733333CC3333333
+      333333377F33333333FF3333C333333330003333733333333777333333333333
+      3000333333333333377733333333333333333333333333333333}
+    NumGlyphs = 2
+  end
+  object pnlregborrar: TPanel
+    Left = 200
+    Top = 48
+    Width = 347
+    Height = 169
+    BorderStyle = bsSingle
+    Color = 13165023
+    TabOrder = 3
+    object GroupBox1: TGroupBox
+      Left = 4
+      Top = 6
+      Width = 334
+      Height = 124
+      Caption = ' Registro a borrar '
+      Color = 13165023
+      Enabled = False
+      ParentColor = False
+      TabOrder = 0
+      object Label1: TLabel
+        Left = 8
+        Top = 18
+        Width = 19
+        Height = 13
+        Caption = 'A'#241'o'
+      end
+      object Label2: TLabel
+        Left = 8
+        Top = 42
+        Width = 66
+        Height = 13
+        Caption = 'N'#250'mero inicial'
+      end
+      object Label3: TLabel
+        Left = 8
+        Top = 66
+        Width = 44
+        Height = 13
+        Caption = 'Final final'
+      end
+      object Label4: TLabel
+        Left = 8
+        Top = 90
+        Width = 72
+        Height = 13
+        Caption = 'Fecha de pago'
+      end
+      object Label5: TLabel
+        Left = 90
+        Top = 18
+        Width = 3
+        Height = 13
+        Caption = ':'
+      end
+      object Label6: TLabel
+        Left = 89
+        Top = 42
+        Width = 3
+        Height = 13
+        Caption = ':'
+      end
+      object Label7: TLabel
+        Left = 88
+        Top = 66
+        Width = 3
+        Height = 13
+        Caption = ':'
+      end
+      object Label8: TLabel
+        Left = 88
+        Top = 90
+        Width = 3
+        Height = 13
+        Caption = ':'
+      end
+      object edtano: TEdit
+        Left = 104
+        Top = 16
+        Width = 49
+        Height = 21
+        TabOrder = 0
+      end
+      object edtinicio: TEdit
+        Left = 104
+        Top = 40
+        Width = 81
+        Height = 21
+        TabOrder = 1
+      end
+      object edtfin: TEdit
+        Left = 104
+        Top = 64
+        Width = 81
+        Height = 21
+        TabOrder = 2
+      end
+      object edtfecpago: TEdit
+        Left = 104
+        Top = 88
+        Width = 105
+        Height = 21
+        TabOrder = 3
+      end
+    end
+    object btborrareg: TBitBtn
+      Left = 192
+      Top = 134
+      Width = 71
+      Height = 28
+      Caption = 'Borrar'
+      TabOrder = 1
+      OnClick = btborraregClick
+      Glyph.Data = {
+        76010000424D7601000000000000760000002800000020000000100000000100
+        04000000000000010000130B0000130B00001000000000000000000000000000
+        800000800000008080008000000080008000808000007F7F7F00BFBFBF000000
+        FF0000FF000000FFFF00FF000000FF00FF00FFFF0000FFFFFF00333333333333
+        333333333333333333FF33333333333330003333333333333777333333333333
+        300033FFFFFF3333377739999993333333333777777F3333333F399999933333
+        3300377777733333337733333333333333003333333333333377333333333333
+        3333333333333333333F333333333333330033333F33333333773333C3333333
+        330033337F3333333377333CC3333333333333F77FFFFFFF3FF33CCCCCCCCCC3
+        993337777777777F77F33CCCCCCCCCC399333777777777737733333CC3333333
+        333333377F33333333FF3333C333333330003333733333333777333333333333
+        3000333333333333377733333333333333333333333333333333}
+      NumGlyphs = 2
+    end
+    object btnsalirreg: TBitBtn
+      Left = 268
+      Top = 134
+      Width = 71
+      Height = 28
+      Caption = 'Cancelar'
+      TabOrder = 2
+      OnClick = btnsalirregClick
+      Glyph.Data = {
+        76010000424D7601000000000000760000002800000020000000100000000100
+        04000000000000010000130B0000130B00001000000000000000000000000000
+        800000800000008080008000000080008000808000007F7F7F00BFBFBF000000
+        FF0000FF000000FFFF00FF000000FF00FF00FFFF0000FFFFFF00333333333333
+        3333333333FFFFF3333333333999993333333333F77777FFF333333999999999
+        33333337777FF377FF3333993370739993333377FF373F377FF3399993000339
+        993337777F777F3377F3393999707333993337F77737333337FF993399933333
+        399377F3777FF333377F993339903333399377F33737FF33377F993333707333
+        399377F333377FF3377F993333101933399377F333777FFF377F993333000993
+        399377FF3377737FF7733993330009993933373FF3777377F7F3399933000399
+        99333773FF777F777733339993707339933333773FF7FFF77333333999999999
+        3333333777333777333333333999993333333333377777333333}
+      NumGlyphs = 2
+    end
+  end
+end
